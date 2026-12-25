@@ -1,0 +1,17 @@
+# Keep the cloud image lean and keep local secrets OUT of it.
+# (static/ icons ARE kept - the HUD serves them.)
+.venv/
+__pycache__/
+*.pyc
+.git/
+.env
+.env.*
+!.env.cloud.example
+.elix_lan_token
+*.log
+elix_server.log
+node_modules/
+recordings/
+*.mp4
+*.mov
+.claude/

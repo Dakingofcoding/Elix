@@ -1,0 +1,14 @@
+
+  ELIX online  ->  http://127.0.0.1:8777   (brain: groq, tools: 87, confirmations: on)
+
+  LAN mode ON -> open http://192.168.1.7:8777 on your own devices; pairing code: 436067
+
+[elix] started Ollama
+[elix] local brain llama3.2:3b warmed up
+[elix] groq failed: [Errno 2] No such file or directory
+[elix] openai failed: [Errno 2] No such file or directory
+[elix] groq failed: [Errno 2] No such file or directory
+[elix] openai failed: [Errno 2] No such file or directory
+[elix] Ollama is down; relaunching it
+[elix] groq failed: [Errno 2] No such file or directory
+[elix] openai failed: [Errno 2] No such file or directory

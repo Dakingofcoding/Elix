@@ -1,0 +1,547 @@
+2026-12-10 22:54:22 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-10 22:54:23 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-10 22:54:23 hotkeys: apps_key=on backup=Ctrl+Alt+E
+2026-12-10 22:54:25 server started pid=20708
+2026-12-10 22:54:30 window opened, in front: True
+2026-12-10 23:08:35 window opened, in front: True
+2026-12-10 23:19:33 apps key: showing
+2026-12-10 23:19:36 window opened, in front: True
+2026-12-11 08:59:13 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-11 08:59:15 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-11 08:59:15 hotkeys: apps_key=on backup=Ctrl+Alt+Space
+2026-12-11 08:59:17 server started pid=21336
+2026-12-12 10:12:54 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-12 10:12:56 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-12 10:12:56 hotkeys: apps_key=on backup=Ctrl+Alt+E
+2026-12-12 10:12:57 server started pid=28432
+2026-12-12 13:31:41 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-12 13:31:44 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-12 13:31:44 hotkeys: apps_key=on backup=Ctrl+Alt+Space
+2026-12-12 13:31:45 server started pid=26028
+2026-12-12 13:32:20 apps key: showing
+2026-12-12 13:32:23 window opened, in front: False
+2026-12-12 16:19:00 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-12 16:19:03 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-12 16:19:03 hotkeys: apps_key=on backup=Ctrl+Alt+Space
+2026-12-12 16:19:05 server started pid=16876
+2026-12-12 16:51:19 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-12 16:51:21 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-12 16:51:21 hotkeys: apps_key=on backup=Ctrl+Alt+Space
+2026-12-12 16:51:23 server started pid=15148
+2026-12-12 16:51:35 window opened, in front: True
+2026-12-12 17:27:36 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-12 17:27:38 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-12 17:27:38 hotkeys: apps_key=on backup=Ctrl+Alt+Space
+2026-12-12 17:27:39 server started pid=19648
+2026-12-12 17:28:00 showing window, in front: True
+2026-12-12 17:28:00 summon -> {"ok":true,"clients":1}
+2026-12-12 17:30:50 window opened, in front: True
+2026-12-12 17:38:00 window opened, in front: True
+2026-12-12 17:46:53 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-12 17:46:54 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-12 17:46:54 hotkeys: apps_key=on backup=Ctrl+Alt+Space
+2026-12-12 17:46:56 server started pid=1564
+2026-12-12 17:47:00 window opened, in front: True
+2026-12-12 17:57:43 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-12 17:57:44 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-12 17:57:44 hotkeys: apps_key=on backup=Ctrl+Alt+Space
+2026-12-12 17:57:46 server started pid=27016
+2026-12-12 17:57:50 showing window, in front: True
+2026-12-12 17:57:50 summon -> {"ok":true,"clients":0}
+2026-12-12 17:59:14 window opened, in front: True
+2026-12-12 18:08:37 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-12 18:08:39 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-12 18:08:39 hotkeys: apps_key=on backup=Ctrl+Alt+Space
+2026-12-12 18:08:41 server started pid=1680
+2026-12-12 18:08:43 showing window, in front: True
+2026-12-12 18:08:44 summon -> {"ok":true,"clients":0}
+2026-12-12 18:13:38 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-12 18:13:40 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-12 18:13:40 hotkeys: apps_key=on backup=Ctrl+Alt+Space
+2026-12-12 18:13:41 server started pid=3380
+2026-12-12 18:13:47 window opened, in front: True
+2026-12-12 18:34:46 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-12 18:34:48 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-12 18:34:48 hotkeys: apps_key=on backup=Ctrl+Alt+Space
+2026-12-12 18:34:49 server started pid=14228
+2026-12-12 18:34:53 showing window, in front: True
+2026-12-12 18:34:53 summon -> {"ok":true,"clients":0}
+2026-12-12 18:56:13 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-12 18:56:15 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-12 18:56:15 hotkeys: apps_key=on backup=Ctrl+Alt+Space
+2026-12-12 18:56:16 server started pid=20636
+2026-12-12 18:56:20 showing window, in front: True
+2026-12-12 18:56:20 summon -> {"ok":true,"clients":0}
+2026-12-12 18:59:20 apps key: showing
+2026-12-12 18:59:20 showing window, in front: True
+2026-12-12 18:59:20 summon -> {"ok":true,"clients":1}
+2026-12-12 18:59:30 apps key: showing
+2026-12-12 18:59:30 showing window, in front: True
+2026-12-12 18:59:30 summon -> {"ok":true,"clients":1}
+2026-12-12 18:59:33 apps key: showing
+2026-12-12 18:59:33 showing window, in front: True
+2026-12-12 18:59:33 summon -> {"ok":true,"clients":1}
+2026-12-12 18:59:39 apps key: showing
+2026-12-12 18:59:40 window opened, in front: True
+2026-12-12 19:00:57 apps key: showing
+2026-12-12 19:00:58 showing window, in front: True
+2026-12-12 19:00:58 summon -> {"ok":true,"clients":1}
+2026-12-12 19:36:13 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-12 19:36:14 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-12 19:36:14 hotkeys: apps_key=on backup=Ctrl+Alt+E
+2026-12-12 19:36:15 server started pid=27596
+2026-12-12 19:36:16 apps key: showing
+2026-12-12 19:36:18 server already running
+2026-12-12 19:36:21 window opened, in front: False
+2026-12-12 19:36:21 window opened, in front: False
+2026-12-12 19:38:21 apps key: hiding window
+2026-12-12 19:38:21 apps key: showing
+2026-12-12 19:38:21 showing window, in front: True
+2026-12-12 19:38:22 summon -> {"ok":true,"clients":1}
+2026-12-12 19:44:48 apps key: showing
+2026-12-12 19:44:48 showing window, in front: True
+2026-12-12 19:44:48 summon -> {"ok":true,"clients":1}
+2026-12-12 19:48:11 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-12 19:48:14 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-12 19:48:14 hotkeys: apps_key=on backup=Ctrl+Alt+E
+2026-12-12 19:48:16 server started pid=12464
+2026-12-12 19:48:22 showing window, in front: True
+2026-12-12 19:48:22 summon -> {"ok":true,"clients":0}
+2026-12-12 19:52:23 window opened, in front: True
+2026-12-12 19:54:23 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-12 19:54:23 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-12 19:54:23 hotkeys: apps_key=on backup=Ctrl+Alt+Space
+2026-12-12 19:54:25 server started pid=6676
+2026-12-12 19:54:30 window opened, in front: True
+2026-12-12 19:54:30 window opened, in front: True
+2026-12-12 19:55:18 apps key: hiding window
+2026-12-12 19:57:06 window opened, in front: True
+2026-12-12 19:59:46 window opened, in front: True
+2026-12-12 20:52:48 apps key: showing
+2026-12-12 20:52:48 showing window, in front: True
+2026-12-12 20:52:48 summon -> {"ok":true,"clients":1}
+2026-12-12 20:55:19 apps key: showing
+2026-12-12 20:55:20 window opened, in front: True
+2026-12-12 21:26:14 apps key: showing
+2026-12-12 21:26:17 window opened, in front: True
+2026-12-12 21:26:20 apps key: showing
+2026-12-12 21:26:21 showing window, in front: True
+2026-12-12 21:26:21 summon -> {"ok":true,"clients":1}
+2026-12-12 21:29:32 apps key: showing
+2026-12-12 21:29:32 showing window, in front: True
+2026-12-12 21:29:32 summon -> {"ok":true,"clients":1}
+2026-12-12 21:42:28 apps key: showing
+2026-12-12 21:42:28 showing window, in front: True
+2026-12-12 21:42:28 summon -> {"ok":true,"clients":1}
+2026-12-12 21:44:52 apps key: showing
+2026-12-12 21:44:52 showing window, in front: True
+2026-12-12 21:44:52 summon -> {"ok":true,"clients":1}
+2026-12-12 21:45:08 apps key: showing
+2026-12-12 21:45:08 showing window, in front: True
+2026-12-12 21:45:08 summon -> {"ok":true,"clients":1}
+2026-12-12 21:45:14 apps key: showing
+2026-12-12 21:45:14 showing window, in front: True
+2026-12-12 21:45:14 summon -> {"ok":true,"clients":1}
+2026-12-12 21:47:00 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-12 21:47:01 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-12 21:47:01 hotkeys: apps_key=on backup=Ctrl+Alt+E
+2026-12-12 21:47:03 server started pid=16208
+2026-12-12 21:53:08 apps key: showing
+2026-12-12 21:53:10 window opened, in front: True
+2026-12-12 22:25:05 apps key: showing
+2026-12-12 22:25:05 showing window, in front: True
+2026-12-12 22:25:05 summon -> {"ok":true,"clients":1}
+2026-12-13 14:10:02 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-13 14:10:03 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-13 14:10:03 hotkeys: apps_key=on backup=Ctrl+Alt+Space
+2026-12-13 14:10:05 server started pid=19288
+2026-12-13 14:10:26 window opened, in front: True
+2026-12-13 14:12:34 apps key: showing
+2026-12-13 14:12:36 window opened, in front: True
+2026-12-13 14:30:16 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-13 14:30:18 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-13 14:30:18 hotkeys: apps_key=on backup=Ctrl+Alt+Space
+2026-12-13 14:30:20 server started pid=6788
+2026-12-13 14:31:44 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-13 14:31:46 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-13 14:31:46 hotkeys: apps_key=on backup=Ctrl+Alt+Space
+2026-12-13 14:31:47 server started pid=6724
+2026-12-13 14:42:31 apps key: showing
+2026-12-13 14:42:31 showing window, in front: True
+2026-12-13 14:42:31 summon -> {"ok":true,"clients":1}
+2026-12-13 14:42:31 apps key: hiding window
+2026-12-13 14:42:32 apps key: showing
+2026-12-13 14:42:32 showing window, in front: True
+2026-12-13 14:42:32 summon -> {"ok":true,"clients":1}
+2026-12-13 14:42:32 apps key: hiding window
+2026-12-13 14:49:29 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-13 14:49:31 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-13 14:49:31 hotkeys: apps_key=on backup=Ctrl+Alt+Space
+2026-12-13 14:49:32 server started pid=16968
+2026-12-13 15:09:35 apps key: showing
+2026-12-13 15:09:39 window opened, in front: True
+2026-12-13 15:27:45 apps key: showing
+2026-12-13 15:27:45 showing window, in front: True
+2026-12-13 15:27:45 summon -> {"ok":true,"clients":1}
+2026-12-13 15:34:55 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-13 15:34:56 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-13 15:34:56 hotkeys: apps_key=on backup=Ctrl+Alt+Space
+2026-12-13 15:34:58 server started pid=21948
+2026-12-13 15:37:51 apps key: showing
+2026-12-13 15:37:53 window opened, in front: True
+2026-12-13 15:43:55 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-13 15:43:56 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-13 15:43:56 hotkeys: apps_key=on backup=Ctrl+Alt+Space
+2026-12-13 15:43:57 server started pid=18692
+2026-12-13 15:43:59 window opened, in front: True
+2026-12-13 15:51:00 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-13 15:51:02 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-13 15:51:02 hotkeys: apps_key=on backup=Ctrl+Alt+Space
+2026-12-13 15:51:03 server started pid=25848
+2026-12-13 18:03:08 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-13 18:03:09 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-13 18:03:09 hotkeys: apps_key=on backup=Ctrl+Alt+Space
+2026-12-13 18:03:11 server started pid=2696
+2026-12-13 18:03:12 apps key: showing
+2026-12-13 18:03:14 apps key: showing
+2026-12-13 18:03:15 server started pid=1488
+2026-12-13 18:03:15 apps key: showing
+2026-12-13 18:03:16 server already running
+2026-12-13 18:03:16 server exited with code 3 - see elix_server.log
+2026-12-13 18:03:17 apps key: showing
+2026-12-13 18:03:17 window opened, in front: True
+2026-12-13 18:03:17 window opened, in front: True
+2026-12-13 18:03:17 window opened, in front: True
+2026-12-13 18:03:17 window opened, in front: True
+2026-12-13 18:03:18 apps key: hiding window
+2026-12-13 18:03:19 apps key: showing
+2026-12-13 18:03:19 showing window, in front: True
+2026-12-13 18:03:19 summon -> {"ok":true,"clients":0}
+2026-12-13 18:03:33 apps key: showing
+2026-12-13 18:03:33 showing window, in front: True
+2026-12-13 18:03:33 summon -> {"ok":true,"clients":0}
+2026-12-13 18:14:53 window opened, in front: True
+2026-12-13 18:14:58 apps key: hiding window
+2026-12-13 18:14:58 apps key: showing
+2026-12-13 18:14:58 showing window, in front: True
+2026-12-13 18:14:58 summon -> {"ok":true,"clients":0}
+2026-12-13 18:24:43 apps key: showing
+2026-12-13 18:24:45 window opened, in front: True
+2026-12-13 18:34:34 apps key: showing
+2026-12-13 18:34:35 window opened, in front: True
+2026-12-13 18:42:53 apps key: showing
+2026-12-13 18:42:54 window opened, in front: True
+2026-12-13 18:46:58 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-13 18:47:00 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-13 18:47:00 hotkeys: apps_key=on backup=Ctrl+Alt+Space
+2026-12-13 18:47:02 server started pid=2804
+2026-12-13 18:47:07 showing window, in front: True
+2026-12-13 18:47:07 summon -> {"ok":true,"clients":0}
+2026-12-13 18:47:49 window opened, in front: True
+2026-12-14 09:16:44 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-14 09:16:47 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-14 09:16:47 hotkeys: apps_key=on backup=Ctrl+Alt+Space
+2026-12-14 09:16:49 server started pid=3316
+2026-12-15 19:27:45 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-15 19:27:47 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-15 19:27:47 hotkeys: apps_key=on backup=Ctrl+Alt+E
+2026-12-15 19:27:48 server started pid=1496
+2026-12-15 20:50:43 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-15 20:50:44 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-15 20:50:44 hotkeys: apps_key=on backup=Ctrl+Alt+E
+2026-12-15 20:50:46 server started pid=11160
+2026-12-15 20:57:45 apps key: showing
+2026-12-15 20:57:46 apps key: showing
+2026-12-15 20:57:47 window opened, in front: True
+2026-12-15 20:57:47 window opened, in front: True
+2026-12-15 21:40:41 apps key: showing
+2026-12-15 21:40:45 window opened, in front: True
+2026-12-16 08:55:17 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-16 08:55:20 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-16 08:55:20 hotkeys: apps_key=on backup=Ctrl+Alt+Space
+2026-12-16 08:55:22 server started pid=21336
+2026-12-16 16:55:34 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-16 16:55:37 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-16 16:55:37 hotkeys: apps_key=on backup=Ctrl+Alt+E
+2026-12-16 16:55:39 server started pid=2964
+2026-12-16 17:12:09 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-16 17:12:11 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-16 17:12:11 hotkeys: apps_key=on backup=Ctrl+Alt+Space
+2026-12-16 17:12:12 server started pid=19848
+2026-12-16 17:29:46 apps key: showing
+2026-12-16 17:29:48 window opened, in front: True
+2026-12-16 22:16:31 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-16 22:16:32 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-16 22:16:32 hotkeys: apps_key=on backup=Ctrl+Alt+Space
+2026-12-16 22:16:34 server started pid=9784
+2026-12-17 20:01:21 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-17 20:01:24 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-17 20:01:24 hotkeys: apps_key=on backup=Ctrl+Alt+Space
+2026-12-17 20:01:26 server started pid=3700
+2026-12-18 09:14:05 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-18 09:14:06 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-18 09:14:06 hotkeys: apps_key=on backup=Ctrl+Alt+Space
+2026-12-18 09:14:08 server started pid=18416
+2026-12-20 18:08:02 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-20 18:08:05 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-20 18:08:05 hotkeys: apps_key=on backup=Ctrl+Alt+Space
+2026-12-20 18:08:07 server started pid=12556
+2026-12-20 18:20:07 apps key: showing
+2026-12-20 18:20:08 window opened, in front: True
+2026-12-20 19:29:43 apps key: showing
+2026-12-20 19:29:45 window opened, in front: True
+2026-12-20 21:38:51 apps key: showing
+2026-12-20 21:38:54 window opened, in front: True
+2026-12-21 11:22:50 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-21 11:22:55 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-21 11:22:55 hotkeys: apps_key=on backup=Ctrl+Alt+Space
+2026-12-21 11:22:57 server started pid=24940
+2026-12-21 21:39:15 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-21 21:39:18 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-21 21:39:18 hotkeys: apps_key=on backup=Ctrl+Alt+E
+2026-12-21 21:39:20 server started pid=18648
+2026-12-22 08:58:23 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-22 08:58:25 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-22 08:58:25 hotkeys: apps_key=on backup=Ctrl+Alt+Space
+2026-12-22 08:58:26 server started pid=11916
+2026-12-22 20:15:10 apps key: showing
+2026-12-22 20:15:12 window opened, in front: True
+2026-12-23 11:20:26 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-23 11:20:28 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-23 11:20:28 hotkeys: apps_key=on backup=Ctrl+Alt+E
+2026-12-23 11:20:30 server started pid=1908
+2026-12-23 14:16:08 apps key: showing
+2026-12-23 14:16:10 window opened, in front: False
+2026-12-23 15:10:40 quit from tray
+2026-12-23 23:01:15 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-23 23:01:17 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-23 23:01:17 hotkeys: apps_key=on backup=Ctrl+Alt+Space
+2026-12-23 23:01:19 server started pid=15496
+2026-12-23 23:43:43 apps key: showing
+2026-12-23 23:43:45 window opened, in front: True
+2026-12-24 00:11:43 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-24 00:11:45 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-24 00:11:45 hotkeys: apps_key=on backup=Ctrl+Alt+Space
+2026-12-24 00:11:47 server started pid=19340
+2026-12-24 18:50:35 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-24 18:50:37 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-24 18:50:37 hotkeys: apps_key=on backup=Ctrl+Alt+Space
+2026-12-24 18:50:38 server started pid=9812
+2026-12-24 18:52:46 apps key: showing
+2026-12-24 18:52:48 window opened, in front: True
+2026-12-24 20:24:50 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-24 20:24:51 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-24 20:24:51 hotkeys: f2=FAILED apps_key=on backup=Ctrl+Alt+Space
+2026-12-24 20:24:53 server started pid=5080
+2026-12-24 20:31:48 apps key: showing
+2026-12-24 20:31:50 window opened, in front: True
+2026-12-24 20:31:53 apps key: showing
+2026-12-24 20:31:54 window opened, in front: True
+2026-12-24 20:32:43 apps key: showing
+2026-12-24 20:32:44 window opened, in front: True
+2026-12-24 20:34:06 apps key: showing
+2026-12-24 20:34:06 showing window, in front: True
+2026-12-24 20:34:06 summon -> {"ok":true,"clients":1}
+2026-12-24 20:44:09 apps key: showing
+2026-12-24 20:44:09 showing window, in front: True
+2026-12-24 20:44:09 summon -> {"ok":true,"clients":1}
+2026-12-25 00:34:01 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-25 00:34:04 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-25 00:34:04 hotkeys: f2=on apps_key=on backup=Ctrl+Alt+E
+2026-12-25 00:34:06 server started pid=19660
+2026-12-25 00:34:08 apps key: showing
+2026-12-25 00:34:10 F2: showing
+2026-12-25 00:34:11 server started pid=20328
+2026-12-25 00:34:13 server already running
+2026-12-25 00:34:14 window opened, in front: True
+2026-12-25 00:34:14 window opened, in front: True
+2026-12-25 00:34:16 F2: hiding window
+2026-12-25 00:34:17 F2: showing
+2026-12-25 00:34:17 showing window, in front: True
+2026-12-25 00:34:17 summon -> {"ok":true,"clients":2}
+2026-12-25 00:34:17 F2: hiding window
+2026-12-25 00:34:18 F2: showing
+2026-12-25 00:34:18 showing window, in front: True
+2026-12-25 00:34:18 summon -> {"ok":true,"clients":2}
+2026-12-25 00:34:19 F2: hiding window
+2026-12-25 00:37:53 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-25 00:37:53 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-25 00:37:53 hotkeys: f2=on apps_key=on backup=Ctrl+Alt+E
+2026-12-25 00:37:55 server started pid=18188
+2026-12-25 00:37:56 showing window, in front: True
+2026-12-25 00:37:56 summon -> {"ok":true,"clients":0}
+2026-12-25 00:45:13 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-25 00:45:15 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-25 00:45:15 hotkeys: f2=on apps_key=on backup=Ctrl+Alt+E
+2026-12-25 00:45:17 server started pid=3260
+2026-12-25 00:45:30 window opened, in front: True
+2026-12-25 00:53:00 F2: showing
+2026-12-25 00:53:01 apps key: showing
+2026-12-25 00:53:02 window opened, in front: True
+2026-12-25 00:53:02 window opened, in front: True
+2026-12-25 00:53:12 F2: hiding window
+2026-12-25 00:53:13 F2: showing
+2026-12-25 00:53:13 showing window, in front: True
+2026-12-25 00:53:13 summon -> {"ok":true,"clients":1}
+2026-12-25 00:53:14 apps key: hiding window
+2026-12-25 00:53:15 apps key: showing
+2026-12-25 00:53:15 showing window, in front: True
+2026-12-25 00:53:15 summon -> {"ok":true,"clients":1}
+2026-12-25 01:04:34 F2: hiding window
+2026-12-25 01:25:33 F2: showing
+2026-12-25 01:25:35 apps key: showing
+2026-12-25 01:25:37 window opened, in front: True
+2026-12-25 01:25:37 window opened, in front: True
+2026-12-25 01:27:30 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-25 01:27:30 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-25 01:27:30 hotkeys: f2=on apps_key=on backup=Ctrl+Alt+E
+2026-12-25 01:27:32 server started pid=22360
+2026-12-25 01:27:36 window opened, in front: True
+2026-12-25 10:23:34 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-25 10:23:35 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-25 10:23:35 hotkeys: f2=on apps_key=on backup=Ctrl+Alt+E
+2026-12-25 10:23:37 server started pid=9148
+2026-12-25 10:23:54 window opened, in front: True
+2026-12-25 10:29:33 F2: showing
+2026-12-25 10:29:34 window opened, in front: True
+2026-12-25 12:05:40 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-25 12:05:42 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-25 12:05:42 hotkeys: f2=on apps_key=on backup=Ctrl+Alt+Space
+2026-12-25 12:05:43 server started pid=18316
+2026-12-25 12:18:04 F2: showing
+2026-12-25 12:18:06 window opened, in front: True
+2026-12-25 12:18:16 apps key: showing
+2026-12-25 12:18:18 window opened, in front: True
+2026-12-25 12:20:41 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-25 12:20:42 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-25 12:20:42 hotkeys: f2=on apps_key=on backup=Ctrl+Alt+Space
+2026-12-25 12:20:43 server started pid=21312
+2026-12-25 12:20:48 showing window, in front: True
+2026-12-25 12:20:48 summon -> {"ok":true,"clients":0}
+2026-12-25 12:22:02 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-25 12:22:04 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-25 12:22:04 hotkeys: f2=on apps_key=on backup=Ctrl+Alt+Space
+2026-12-25 12:22:05 server started pid=15868
+2026-12-25 12:22:11 window opened, in front: True
+2026-12-25 14:03:13 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-25 14:03:14 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-25 14:03:14 hotkeys: f2=on apps_key=on backup=Ctrl+Alt+E
+2026-12-25 14:03:15 server started pid=13120
+2026-12-25 14:05:32 apps key: showing
+2026-12-25 14:05:33 window opened, in front: True
+2026-12-25 14:24:35 apps key: showing
+2026-12-25 14:24:37 window opened, in front: True
+2026-12-25 14:26:29 apps key: showing
+2026-12-25 14:26:32 window opened, in front: True
+2026-12-25 14:28:11 apps key: showing
+2026-12-25 14:28:13 window opened, in front: True
+2026-12-25 14:28:30 F2: showing
+2026-12-25 14:28:30 showing window, in front: True
+2026-12-25 14:28:30 summon -> {"ok":true,"clients":1}
+2026-12-25 14:28:31 F2: hiding window
+2026-12-25 14:28:32 F2: showing
+2026-12-25 14:28:32 showing window, in front: True
+2026-12-25 14:28:32 summon -> {"ok":true,"clients":1}
+2026-12-25 14:28:32 F2: hiding window
+2026-12-25 14:28:56 apps key: showing
+2026-12-25 14:28:56 showing window, in front: True
+2026-12-25 14:28:56 summon -> {"ok":true,"clients":1}
+2026-12-25 14:31:02 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-25 14:31:03 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-25 14:31:05 pinned to Start/Desktop: C:\Users\muham\Desktop\Elix.lnk; C:\Users\muham\OneDrive\Desktop\Elix.lnk; C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Elix.lnk
+2026-12-25 14:31:05 hotkeys: f2=on apps_key=on backup=Ctrl+Alt+E
+2026-12-25 14:31:06 server started pid=2796
+2026-12-25 14:31:14 showing window, in front: True
+2026-12-25 14:31:14 summon -> {"ok":true,"clients":0}
+2026-12-25 14:32:21 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-25 14:32:22 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-25 14:32:22 hotkeys: f2=on apps_key=on backup=Ctrl+Alt+E
+2026-12-25 14:32:23 server started pid=22132
+2026-12-25 14:32:27 window opened, in front: True
+2026-12-25 14:35:32 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-25 14:35:33 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-25 14:35:36 pinned to Start/Desktop: C:\Users\muham\Desktop\Elix.lnk; C:\Users\muham\OneDrive\Desktop\Elix.lnk; C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Elix.lnk
+2026-12-25 14:35:36 hotkeys: f2=on apps_key=on backup=Ctrl+Alt+Space
+2026-12-25 14:35:37 server started pid=20976
+2026-12-25 14:35:41 login greeting
+2026-12-25 14:35:42 apps key: showing
+2026-12-25 14:35:42 showing window, in front: True
+2026-12-25 14:35:42 summon -> {"ok":true,"clients":1}
+2026-12-25 14:35:42 window opened, in front: True
+2026-12-25 14:35:50 apps key: showing
+2026-12-25 14:35:51 window opened, in front: True
+2026-12-25 14:48:38 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-25 14:48:39 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-25 14:48:39 hotkeys: f2=on apps_key=on backup=Ctrl+Alt+Space
+2026-12-25 14:48:41 server started pid=16412
+2026-12-25 14:48:55 login greeting
+2026-12-25 14:49:04 window opened, in front: True
+2026-12-25 14:49:08 apps key: showing
+2026-12-25 14:49:10 window opened, in front: True
+2026-12-25 14:57:39 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-25 14:57:41 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-25 14:57:41 hotkeys: f2=on apps_key=on backup=Ctrl+Alt+Space
+2026-12-25 14:57:42 server started pid=5804
+2026-12-25 14:57:47 window opened, in front: True
+2026-12-25 15:33:34 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-25 15:33:34 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-25 15:33:34 hotkeys: f2=on apps_key=on backup=Ctrl+Alt+Space
+2026-12-25 15:33:36 server started pid=22252
+2026-12-25 15:33:38 window opened, in front: True
+2026-12-25 15:34:08 apps key: showing
+2026-12-25 15:34:09 window opened, in front: True
+2026-12-25 15:34:12 F2: showing
+2026-12-25 15:34:13 window opened, in front: True
+2026-12-25 15:34:39 apps key: showing
+2026-12-25 15:34:40 window opened, in front: True
+2026-12-25 15:34:55 apps key: showing
+2026-12-25 15:34:56 window opened, in front: True
+2026-12-25 15:35:03 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-25 15:35:04 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-25 15:35:04 hotkeys: f2=on apps_key=on backup=Ctrl+Alt+Space
+2026-12-25 15:35:05 server started pid=20316
+2026-12-25 15:35:07 window opened, in front: True
+2026-12-25 15:35:33 apps key: showing
+2026-12-25 15:35:34 window opened, in front: True
+2026-12-25 15:35:35 F2: showing
+2026-12-25 15:35:36 window opened, in front: True
+2026-12-25 15:35:41 server started pid=5760
+2026-12-25 15:35:49 pinned to Start/Desktop: C:\Users\muham\Desktop\Elix.lnk; C:\Users\muham\OneDrive\Desktop\Elix.lnk; C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Elix.lnk
+2026-12-25 15:35:58 window opened, in front: True
+2026-12-25 15:37:07 window opened, in front: True
+2026-12-25 15:37:12 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-25 15:37:12 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-25 15:37:12 hotkeys: f2=on apps_key=on backup=Ctrl+Alt+Space
+2026-12-25 15:37:14 server started pid=23320
+2026-12-25 15:37:16 window opened, in front: True
+2026-12-25 15:37:23 showing window, in front: True
+2026-12-25 15:37:23 summon -> {"ok":true,"clients":1}
+2026-12-25 15:37:27 server started pid=18268
+2026-12-25 15:37:35 quit from tray
+2026-12-25 15:42:09 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-25 15:42:10 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-25 15:42:10 hotkeys: f2=on apps_key=on backup=Ctrl+Alt+Space
+2026-12-25 15:42:12 server started pid=9712
+2026-12-25 15:42:16 window opened, in front: True
+2026-12-25 15:43:33 apps key: showing
+2026-12-25 15:43:36 window opened, in front: True
+2026-12-25 16:10:27 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-25 16:10:27 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-25 16:10:27 hotkeys: f2=on apps_key=on backup=Ctrl+Alt+Space
+2026-12-25 16:10:29 server started pid=17016
+2026-12-25 16:10:33 window opened, in front: True
+2026-12-25 16:18:45 apps key: showing
+2026-12-25 16:18:45 window opened, in front: True
+2026-12-25 16:49:32 apps key: showing
+2026-12-25 16:49:33 window opened, in front: True
+2026-12-25 18:03:13 --- ELIX tray starting from C:\Users\muham\OneDrive\Desktop\Elix
+2026-12-25 18:03:15 autostart on: C:\Users\muham\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Elix.lnk
+2026-12-25 18:03:15 hotkeys: f2=on apps_key=on backup=Ctrl+Alt+Space
+2026-12-25 18:03:17 server started pid=24216
+2026-12-25 18:03:26 login greeting
+2026-12-25 18:03:27 window opened, in front: True
+2026-12-25 18:03:30 apps key: showing
+2026-12-25 18:03:31 showing window, in front: True
+2026-12-25 18:03:31 summon -> {"ok":true,"clients":1}
+2026-12-25 18:04:17 apps key: showing
+2026-12-25 18:04:19 window opened, in front: True
